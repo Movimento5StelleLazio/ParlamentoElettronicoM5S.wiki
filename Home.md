@@ -1,1 +1,6 @@
-Welcome to the ParlamentoElettronicoM5S wiki!
+Welcome to the Parlamento Elettronico M5S wiki!
+
+Progetto Parlamento Elettronico REGIONALE del M5S v0.15
+https://pdfzen.com/26b80e
+
+http://liquidfeedback.org/
