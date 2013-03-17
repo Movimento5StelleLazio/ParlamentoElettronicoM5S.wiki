@@ -1,85 +1,87 @@
-Welcome to Texts!
-=================
+Design Document
+---------------
 
-Texts is “rich editor for plain text”—you can write documents in visual
-interface and they will be saved in plain text format with Markdown markup. This
-document shows some styles available in Texts. Please feel free to edit it—a
-fresh copy is always available via Help menu.
+Parlamento Elettronico M5S Lazio
+--------------------------------
 
-Inline Formatting
------------------
 
-To apply *emphasis* or **strong emphasis** press ⌘I or ⌘B and type. Press again
-to turn it off.
+
+Modifiche da fare:
+
+
+
+1.  DB TABLE member :
+
+    1.  Campo da aggiungere: "codice_fiscale"
+
+    2.  Campo da aggiungere: "rsa_public_key"
+
+    3.  Campo da aggiungere: "m5s_id"
+
+    4.  Campo da aggiungere: "certification_level" (0 = non certificato, 1 =
+        certificato, 2 = pec, 3 = token)
+
+    5.  Campo da aggiungere: "token_serial"
+
+    6.  Campo da aggiungere: "PEC_public_key"
+
+    7.  Campo da aggiungere: "eletto" (yes or no)
+
+    8.  Campo da aggiungere: "unità_incarico" (Id unità divise da virgola, Es.
+        Regione Lazio, Comune Roma, etc.)
+
+    9.  Campo da aggiungere: "tipo_commissione" (0 = nessuna, 1 = rapporti, 2 =
+        tecnica, 3 = legale, 4 = speciale )
+
+    10. Campo da aggiungere: "ambito_tecnico" (1 = Biologia, 2 = Fisica, 3 =
+        statistica, 4 = economia, 5 = ingegneria edile, etc.)
+
+    11. Campo da aggiungere: "indice_competenza" (calcolato usando funzione da
+        definire)
+
+    12. Campo da aggiungere: "chiamate_in_commissione"
+
+    13. Campo da aggiungere: "commissione_id" (riferimento ad una commissione
+        nella table commissioni)
+
+    
+
+2.  DB TABLE "issue".
+
+    1.  Campo da aggiungere: "commission_request" (0 = nessuna, 1 = pendente, 2
+        = richiesta, 3 = attiva, 4 = chiusa)
+
+    2.  Campo da aggiungere: "commission_time" (intervallo di tempo massimo per
+        la commissione)
+
+    3.  Campo da aggiungere: "commission_start_time"
+
+    4.  Campo da aggiungere: "commission_end_time"
+
+    5.  Campo da aggiungere: "commission_id"
+
+    6.  Campo da aggiungere: a "state" il modo "commission_voting"
+        (fully_frozen) (si vota per decidere se richiedere commissione tecnica)
+
+    7.  Campo da aggiungere: a "state" il modo "commission_phase" (half_frozen)
+        (sotto scrutinio commissione)
+
+    8.  Campo da aggiungere: a "state" il modo "report_phase" (half_frozen)
+        (congelamento per esaminare e discutere rapporto commissione)
+
+    9.  Campo da aggiungere: a "state" il modo "report_voting" (fully_frozen)
+        (voto per approvare il rapporto della commissione o rigettarlo)
+
+    10. Campo da aggiungere: a "state" il modo "legal_scrutiny_phase"
+        (fully_frozen) (sotto scrutinio commissione legale)
+
+    11. Campo da aggiungere: a "state" il modo "legal_scrutiny_vote"
+        (fully_frozen) (voto per approvare la versione corretta dalla
+        commissione legale)
+
+
 
 Footnotes
 ---------
 
-Notes can be placed anywhere[^1] in the source file (press ⌘R to insert one).
-When document is published to paper-oriented format (PDF or Word) footnotes are
-displayed at the bottom of the corresponding page. E-book readers usually
-display notes in popups.
 
-[^1]: Yes, right here.
-
-Hyperlinks
-----------
-
-Press ⌘K to insert a hyperlink. It can be either literal URL (e.g.
-<http://www.google.com/>) or have some [text][2]. Click URL with ⌘ key pressed
-to open it in web browser.
-
-[2]: <http://www.texts.io/>
-
-Math
-----
-
-Formulas can be placed inline like $E=mc^2$ or in a separate paragraph, like the
-following one. Standard LaTeX syntax is supported.
-
-$$
-\frac{n!}{k!(n-k)!} = \binom{n}{k}
-$$
-
-Code
-----
-
-Inline `code` gets monospaced font.
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Verbatim blocks use monospaced font as well and preserve line
-breaks
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Press “Enter” key inside code block to insert a line break or “Shift+Enter” to
-end code block.
-
-Lists
------
-
--   First bulleted item.
-
--   Second bulleted item.
-
-    -   Subitem.
-
-        -   Subsubitem.
-
-            -   And some more.
-
-1.  First numbered item.
-
-2.  Second numbered item.
-
-    1.  Subitem.
-
-        1.  Subsubitem.
-
-Lists can be entered via autoformatting: type minus and space for bulleted item
-or “1”, point and space for numbered item. Press “Tab” or “Shift+Tab” to
-indent/unindent items.
-
-Happy writing!
-==============
-
-Got a question? Visit <http://www.texts.io/support/>.
