@@ -9,7 +9,7 @@ Modifiche da fare:
 
 
 
-**Task 1** - DB TABLE "member" :
+**Task A1** - DB TABLE "member" :
 
     1. Campo da aggiungere: "codice_fiscale"
 
@@ -45,7 +45,7 @@ Modifiche da fare:
 
    
 
-**Task 2** - DB TABLE "issue".
+**Task A2** - DB TABLE "issue".
 
     1.  Campo da aggiungere: "commission_request" (0 = nessuna, 1 = pendente, 2
         = richiesta, 3 = attiva, 4 = chiusa)
