@@ -10,7 +10,7 @@
 
 
 
-1.  DB TABLE member :
+1.  DB TABLE "member" :
 
     1.  Campo da aggiungere: "codice_fiscale"
 
@@ -42,10 +42,9 @@
     12. Campo da aggiungere: "chiamate_in_commissione"
 
     13. Campo da aggiungere: "commissione_id" (riferimento ad una commissione
-        nella table commissioni)
+        nella table commissioni).
 
-
-    
+   ;
 
 2.  DB TABLE "issue".
 
