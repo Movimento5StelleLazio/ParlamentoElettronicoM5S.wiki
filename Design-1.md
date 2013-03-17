@@ -44,6 +44,7 @@
     13. Campo da aggiungere: "commissione_id" (riferimento ad una commissione
         nella table commissioni)
 
+
     
 
 2.  DB TABLE "issue".
