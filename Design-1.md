@@ -1,16 +1,15 @@
 **Design Pagina 1**
----------------
+
 
 **Parlamento Elettronico M5S Lazio**
---------------------------------
 
-
+**Strutture Dati**
 
 **Modifiche da fare:**
 
 
 
-1.  DB TABLE "member" :
+Task 1 - **DB TABLE "member" :**
 
     1.  Campo da aggiungere: "codice_fiscale"
 
@@ -44,9 +43,9 @@
     13. Campo da aggiungere: "commissione_id" (riferimento ad una commissione
         nella table commissioni).
 
-   ;
+   
 
-2.  DB TABLE "issue".
+ Task 2 - **DB TABLE "issue".**
 
     1.  Campo da aggiungere: "commission_request" (0 = nessuna, 1 = pendente, 2
         = richiesta, 3 = attiva, 4 = chiusa)
