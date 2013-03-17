@@ -45,7 +45,7 @@ Modifiche da fare:
 
    
 
-** Task 2** - DB TABLE "issue".
+**Task 2** - DB TABLE "issue".
 
     1.  Campo da aggiungere: "commission_request" (0 = nessuna, 1 = pendente, 2
         = richiesta, 3 = attiva, 4 = chiusa)
