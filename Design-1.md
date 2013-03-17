@@ -11,7 +11,7 @@ Modifiche da fare:
 
 Task 1 - DB TABLE "member" :
 
-    1.  Campo da aggiungere: "codice_fiscale"
+    1. Campo da aggiungere: "codice_fiscale"
 
     2.  Campo da aggiungere: "rsa_public_key"
 
