@@ -1,4 +1,3 @@
-
 # UI Design
 
 **Task B1** - Distinzione tra "Unità Assemblea Interna" e "Unità Assemblea Cosa Pubblica"
