@@ -1,7 +1,19 @@
-# UI Design
+Design UI - 1
+Distinzione tra "Unità Assemblea Interna" e "Unità Assemblea Cosa Pubblica"
 
-**Task B1** - Distinzione tra "Unità Assemblea Interna" e "Unità Assemblea Cosa Pubblica"
+**Task B1** - Creazione in admin/units di un bottone per copiare le aree da un altra unità
 
-1. Creazione in admin/units di un bottone per copiare le aree da un altra unità
-2. Possibilità di selezionare layout di aree di default per Interna e Cosa Pubblica
+<a href="http://tinypic.com?ref=4g979" target="_blank"><img src="http://i45.tinypic.com/4g979.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+**Task B2** - Creazione di template per la suddivisione in aree delle unità premendo il bottone "Copia la divisione in aree di questa unità come Template". Dai un nome al template.
+
+<a href="http://tinypic.com?ref=2m43b0p" target="_blank"><img src="http://i48.tinypic.com/2m43b0p.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+**Task B3** - Possibilità di selezionare un template di aree e aggiungerlo ad una unità. Checkbox con due opzioni:
+
+* Non selezionato (default) : le aree già esistenti non vengono disattivate prima di incollare il template. In caso di conflitto di nomi, si aggiunge l'estensione _1, _2, _3, etc.
+
+* Selezionato : le are già esistenti vengono disattivate prima di incollare il template
+
+<a href="http://tinypic.com?ref=n6dyx3" target="_blank"><img src="http://i50.tinypic.com/n6dyx3.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
