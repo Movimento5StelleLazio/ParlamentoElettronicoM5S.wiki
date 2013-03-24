@@ -81,7 +81,7 @@ Modifiche da fare:
 
 **Task A3** - Creazione DB TABLE "template".
 
-    1.  Campo da aggiungere: PRIMARY KEY : "template_id"
+    1.  Campo da aggiungere: "template_id"
     2.  Campo da aggiungere: "name"
     3.  Campo da aggiungere: "description"
 
