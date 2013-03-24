@@ -6,7 +6,7 @@
 
 <a href="http://tinypic.com?ref=4g979" target="_blank"><img src="http://i45.tinypic.com/4g979.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-**Task B2** - Creazione di template per la suddivisione in aree delle unità. Se si sceglie <nuovo> si da un nuovo nome al template, altrimenti se si sceglie il nome di un template esistente si visualizza il testo del nome di questo e lo si può modificare, ma se si salva con lo stesso nome di un template esistente, viene automaticamente aggiunta una desinenza alla stringa del nome con _1, _2, etc.
+**Task B2** - Creazione di template per la suddivisione in aree delle unità. Se si sceglie <nuovo> si da un nuovo nome al template, altrimenti se si sceglie il nome di un template esistente si visualizza il testo del nome di questo e lo si può modificare, ma se si salva con lo stesso nome di un template esistente, viene automaticamente aggiunta una desinenza alla stringa del nome con _1, _2, etc. I template esistenti non possono essere sovrascritti o cancellati.
 
 <a href="http://tinypic.com?ref=2m43b0p" target="_blank"><img src="http://i48.tinypic.com/2m43b0p.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
