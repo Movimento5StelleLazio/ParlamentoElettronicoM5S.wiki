@@ -79,8 +79,21 @@ Modifiche da fare:
         commissione legale)
 
 
+**Task A3** - Creazione DB TABLE "template".
+
+    1.  Campo da aggiungere: "template_id"
+    2.  Campo da aggiungere: "name"
+    3.  Campo da aggiungere: "description"
+
+
+**Task A4** - Creazione DB TABLE "template_areas".
+
+    1.  Campo da aggiungere: id : "template_id&areas"
+    2.  Campo da aggiungere: "template_id"
+    3.  Campo da aggiungere: "areas"
+
+
 
 **Footnotes**
 ---------
-
 
