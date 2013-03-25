@@ -4,10 +4,11 @@
 Parlamento Elettronico M5S Lazio
 # Legenda:
 
-Branch = Branch di progetto dove viene implementata la feature
-Datatype = Data type sull'RDBMS
-Done = Cosa è stato fatto
-TBD = To be defined - Da definire
+* Branch = Branch di progetto dove viene implementata la feature
+* Datatype = Data type sull'RDBMS
+* Done = Cosa è stato fatto
+* TBD = To be defined - Da definire
+* TODO = Da fare
 
 # Strutture Dati
 
