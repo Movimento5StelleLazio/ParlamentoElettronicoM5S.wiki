@@ -2,6 +2,12 @@
 
 
 Parlamento Elettronico M5S Lazio
+# Legenda:
+
+Branch = Branch di progetto dove viene implementata la feature
+Datatype = Data type sull'RDBMS
+Done = Cosa è stato fatto
+TBD = To be defined - Da definire
 
 # Strutture Dati
 
@@ -12,17 +18,26 @@ Modifiche da fare:
 **Task A1** - DB TABLE "member" :
 
     1. Campo da aggiungere: "codice_fiscale"
+* Branch: ralzakark/codice_fiscale
+* Datatype: varchar(16)
+* Done: Implementato. Editabile dal pannello admin. Controllo applicativo su lunghezza, forzato uppercase * in fase di salvataggio.
+* TODO: Creare constraint sul db per il check del carattere di controllo del CF
 
     2.  Campo da aggiungere: "rsa_public_key"
+* Datatype: bytea
 
-    3.  Campo da aggiungere: "m5s_id"
+    3.  Campo da aggiungere: "m5sid"
+* Datatype: text
 
     4.  Campo da aggiungere: "certification_level" (0 = non certificato, 1 =
         certificato, 2 = pec, 3 = token)
+* Datatype: integer
 
     5.  Campo da aggiungere: "token_serial"
+* Datatype: text
 
     6.  Campo da aggiungere: "PEC_public_key"
+* Datatype: bytea
 
     7.  Campo da aggiungere: "eletto" (yes or no)
 
@@ -93,6 +108,15 @@ Modifiche da fare:
     3.  Campo da aggiungere: "area_id"
 
 
+**Task A5** - Creazione DB TABLE "committee".
+
+    1. Campo "id" -> integer
+    2. Campo "name" -> text
+    3. Campo "description" -> text
+    4. Campo "text_search_data" -> tsvector
+
+* Branch: ralzakark/committee
+* Done: Pannello creazione nomi commissioni
 
 **Footnotes**
 ---------
