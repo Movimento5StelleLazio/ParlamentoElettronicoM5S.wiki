@@ -25,22 +25,30 @@ Modifiche da fare:
 * TODO: Creare constraint sul db per il check del carattere di controllo del CF
 
     2.  Campo da aggiungere: "rsa_public_key"
+* Branch: ralzakark/campi_2
 * Datatype: bytea
 
     3.  Campo da aggiungere: "m5sid"
+* Branch: ralzakark/campi_2
 * Datatype: text
 
     4.  Campo da aggiungere: "certification_level" (0 = non certificato, 1 =
         certificato, 2 = pec, 3 = token)
+* Branch: ralzakark/campi_2
 * Datatype: integer
 
     5.  Campo da aggiungere: "token_serial"
+* Branch: ralzakark/campi_2
 * Datatype: text
 
     6.  Campo da aggiungere: "PEC_public_key"
 * Datatype: bytea
 
     7.  Campo da aggiungere: "eletto" (yes or no)
+* Branch: ralzakark/campi_1
+* Datatype: boolean
+* Done: Implementato. Editabile dal pannello admin.
+* TBD: Stabilire se deve essere implementato solo tramite tabella unit_elected (unit_id, member_id)
 
     8.  Campo da aggiungere: "unità_incarico" (Id unità divise da virgola, Es.
         Regione Lazio, Comune Roma, etc.)
