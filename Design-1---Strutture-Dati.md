@@ -105,7 +105,7 @@ Modifiche da fare:
 
 **Task A3** - Creazione DB TABLE "template".
 
-    1.  Campo "template_id" -> integer
+    1.  Campo "id" -> integer (PRIMARY KEY)
     2.  Campo "name" -> text
     3.  Campo "description" -> text
 
@@ -113,7 +113,7 @@ Modifiche da fare:
 
 **Task A4** - Creazione DB TABLE "template_area".
 
-    1. Campo "id" -> integer
+    1. Campo "id" -> integer  (PRIMARY KEY)
     2. Campo "template_id" -> integer
     3. Campo "name" -> text
     4. Campo "description" -> text
