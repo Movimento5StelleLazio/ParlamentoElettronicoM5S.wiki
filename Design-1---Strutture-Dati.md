@@ -113,13 +113,24 @@ Modifiche da fare:
 
 **Task A4** - Creazione DB TABLE "template_area".
 
-    1.  PRIMARY KEY ("template_id", "skeleton_area_id")
-    2.  Campo "template_id" -> int4
-    3.  Campo "skeleton_area_id" -> int4
+    1. Campo "id" -> integer
+    2. Campo "template_id" -> integer
+    3. Campo "name" -> text
+    4. Campo "description" -> text
+    5. Campo "active" -> boolean
 
 * Branch: ralzakark/template
 
-**Task A5** - Creazione DB TABLE "committee".
+**Task A5** - Creazione DB TABLE "template_area_allowed_policy".
+
+    1. PRIMARY KEY ("template_area_id", "policy_id")
+    2. Campo "template_area_id" -> int4
+    3. Campo "policy_id" -> int4
+    4. Campo "active" -> boolean
+
+* Branch: ralzakark/template
+
+**Task A6** - Creazione DB TABLE "committee".
 
     1. Campo "id" -> integer
     2. Campo "name" -> text
@@ -128,24 +139,6 @@ Modifiche da fare:
 
 * Branch: ralzakark/committee
 * Done: Pannello creazione nomi commissioni
-
-**Task A6** - Creazione DB TABLE "skeleton_area".
-
-    1. Campo "id" -> integer
-    2. Campo "name" -> text
-    3. Campo "description" -> text
-    4. Campo "active" -> boolean
-
-* Branch: ralzakark/template
-
-**Task A7** - Creazione DB TABLE "skeleton_area_allowed_policy".
-
-    1. PRIMARY KEY ("skeleton_area_id", "policy_id")
-    2. Campo "skeleton_area_id" -> int4
-    3. Campo "policy_id" -> int4
-    4. Campo "active" -> boolean
-
-* Branch: ralzakark/template
 
 **Footnotes**
 ---------
