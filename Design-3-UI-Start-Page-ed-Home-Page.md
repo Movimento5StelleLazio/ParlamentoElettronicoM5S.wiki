@@ -1,6 +1,6 @@
 # Design UI - 3
 
-_Nota: le combinazioni colore sono da definire._
+_Nota: le combinazioni colore sono da definire. Il font utilizzato è l'Optima_
 
 **START PAGE**
 
@@ -9,6 +9,8 @@ _Nota: le combinazioni colore sono da definire._
 - ASSEMBLEA REGIONE LAZIO
 - ASSEMBLEA INTERNA MOVIMENTO 5 STELLE 
 - GUIDA ALL'ISCRIZIONE
+
+Il bottone con l'ombra dovrà essere realizzato una volta per tutte. Sarà un oggetto dalla forma costante e ovunque nel sistema l'utente vedendolo saprà che è qualcosa da premere. Solo la forma può mutare di proporzioni per adattarsi al testo, mantenendo però dimensioni ampie per le interfacce Touch. Ogni bottone deve essere in pratica una versione deformata opportunamente dello stesso bottone giallo. 
 
 <a href="http://tinypic.com?ref=2a9sjy8" target="_blank"><img src="http://i49.tinypic.com/2a9sjy8.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
