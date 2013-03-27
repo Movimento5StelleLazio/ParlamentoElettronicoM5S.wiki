@@ -1,0 +1,27 @@
+# Design UI - 3
+
+**START PAGE**
+
+**Task C1** - Creazione di una pagina addizionale che viene servita come Start Page di Liquid Feedback. In questa Start Page vi saranno 3 bottoni:
+
+- ASSEMBLEA REGIONE LAZIO
+- ASSEMBLEA INTERNA MOVIMENTO 5 STELLE 
+- GUIDA ALL'ISCRIZIONE
+
+<a href="http://tinypic.com?ref=2a9sjy8" target="_blank"><img src="http://i49.tinypic.com/2a9sjy8.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+**HOME PAGE**
+
+**Task C2** - Una volta scelta l'assemblea a cui si vuole partecipare nella Start Page, premendo il bottone viene servita la pagina dell'utente, con visualizzate 4 OPZIONI, un Bottone FILTRI e la Lista delle Proposte divisa in due colonne (proposte votate, e proposte fatte) elencate in ordine cronologico. Scorrendo la pagina nuove proposte vengono caricate automaticamente e aggiunte alla lista.
+
+<a href="http://tinypic.com?ref=15hcsx2" target="_blank"><img src="http://i46.tinypic.com/15hcsx2.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+**Task C3** - Se si preme il bottone FILTRI, un'area si apre tra il il menu opzioni e la lista proposte, e compare un menu con tre tipi di filtri: 
+
+* filtra le proposte mostrando solo quelle nella fase selezionata
+* filtra le proposte a cui partecipo mostrando solo quelle nella categoria selezionata
+* mostra solo le seguenti unità
+
+Questi sono i medesimi bottoni filtro di liquid feedback, solo ordinati in modo diverso.
+
+<a href="http://tinypic.com?ref=kdadxs" target="_blank"><img src="http://i50.tinypic.com/kdadxs.png" border="0" alt="Image and video hosting by TinyPic"></a>
