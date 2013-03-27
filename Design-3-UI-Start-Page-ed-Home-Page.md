@@ -27,5 +27,6 @@ Il bottone con l'ombra dovrà essere realizzato una volta per tutte. Sarà un og
 * mostra solo le seguenti unità
 
 Questi sono i medesimi bottoni filtro di liquid feedback, solo ordinati in modo diverso.
+NOTA: devono essere ricolorati in Giallo.
 
 <a href="http://tinypic.com?ref=kdadxs" target="_blank"><img src="http://i50.tinypic.com/kdadxs.png" border="0" alt="Image and video hosting by TinyPic"></a>
