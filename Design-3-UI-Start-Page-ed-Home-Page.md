@@ -1,5 +1,7 @@
 # Design UI - 3
 
+_Nota: le combinazioni colore sono da definire._
+
 **START PAGE**
 
 **Task C1** - Creazione di una pagina addizionale che viene servita come Start Page di Liquid Feedback. In questa Start Page vi saranno 3 bottoni:
