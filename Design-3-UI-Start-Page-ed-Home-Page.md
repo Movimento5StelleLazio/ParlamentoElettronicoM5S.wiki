@@ -1,6 +1,6 @@
 # Design UI - 3
 
-_Nota: le combinazioni colore sono da definire. Il font utilizzato è l'Optima_
+_Nota: le combinazioni colore sono da definire. La sfumatura blu deve essere eliminata lasciando sfondo bianco. Il font utilizzato è l'Optima.
 
 **START PAGE**
 
@@ -18,7 +18,7 @@ Il bottone con l'ombra dovrà essere realizzato una volta per tutte. Sarà un og
 
 **Task C2** - Una volta scelta l'assemblea a cui si vuole partecipare nella Start Page, premendo il bottone viene servita la pagina dell'utente, con visualizzate 4 OPZIONI, un Bottone FILTRI e la Lista delle Proposte divisa in due colonne (proposte votate, e proposte fatte) elencate in ordine cronologico. Scorrendo la pagina nuove proposte vengono caricate automaticamente e aggiunte alla lista.
 
-<a href="http://tinypic.com?ref=15hcsx2" target="_blank"><img src="http://i46.tinypic.com/15hcsx2.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=29fcdh3" target="_blank"><img src="http://i48.tinypic.com/29fcdh3.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 **Task C3** - Se si preme il bottone FILTRI, un'area si apre tra il il menu opzioni e la lista proposte, e compare un menu con tre tipi di filtri: 
 
