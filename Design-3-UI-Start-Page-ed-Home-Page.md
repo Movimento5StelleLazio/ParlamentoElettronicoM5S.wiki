@@ -18,12 +18,13 @@ Il bottone con l'ombra dovrà essere realizzato una volta per tutte. Sarà un og
 
 **Task C2** - Una volta scelta l'assemblea a cui si vuole partecipare nella Start Page, premendo il bottone viene servita la pagina dell'utente, con visualizzate 4 OPZIONI, un Bottone FILTRI e la Lista delle Proposte divisa in due colonne (proposte votate, e proposte fatte) elencate in ordine cronologico. Scorrendo la pagina nuove proposte vengono caricate automaticamente e aggiunte alla lista.
 
-Al box di ogni proposta votata deve essere aggiunta una label rettangolare dagli angoli smussati con scritto:  HAI VOTATO SI (in verde) o HAI VOTATO NO (in rosso).
+Al box di ogni proposta votata deve essere aggiunta una label rettangolare dagli angoli smussati ("box voto") con scritto:  HAI VOTATO SI (in verde) o HAI VOTATO NO (in rosso).
 
-In caso di voto con il metodo Schultz, verrà visualizzato il NOME della PROPOSTA CHE HA VINTO.
-Nel box verrà visualizzato SI o NO secondo questo criterio:
-1) Se la proposta alternativa che ha vinto era stata messa in una qualsiasi delle le posizioni di preferenza dell'utente sopra il neutrale o neutrale, sarà visualizzato il SI
-2) Se la proposta alternativa che ha vinto era stata messa in una qualsiasi delle posizioni di preferenza dell'utente sotto il neutrale, ovvero preferenza negativa, sarà visualizzato il NO.
+In caso di voto con il metodo **Schultz**, verrà visualizzato nel box della proposta il NOME della PROPOSTA CHE HA VINTO. Nel box voto verrà visualizzato SI o NO secondo questo criterio:
+
+* Se la proposta alternativa che ha vinto era stata messa in una qualsiasi delle le posizioni di preferenza dell'utente sopra il neutrale o neutrale, sarà visualizzato nel box voto il SI
+
+* Se la proposta alternativa che ha vinto era stata messa in una qualsiasi delle posizioni di preferenza dell'utente sotto il neutrale, ovvero preferenza negativa, sarà visualizzato nel box voto il NO.
 
 <a href="http://tinypic.com?ref=29fcdh3" target="_blank"><img src="http://i48.tinypic.com/29fcdh3.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
