@@ -11,10 +11,10 @@ Per i collaboratori:
 
 Procedura per Collaborare (_Fork & Pull Model_):
 - Fare un fork
-- clonarlo in Locale (sul vostro computer)
-- fare le modifiche in Locale
+- clonarlo in Locale (sul vostro computer) in un branch master
+- fare le modifiche in Locale in un branch sviluppo
 - aggiornare la propria Locale facendo un pull dell'ultima versione Master (o Test) del main repository
-- fare il merge in locale e risolvere i conflitti
-- fare il push nel vostro fork su github della versione fixata che ora avete in Locale
+- fare il merge in locale del branch sviluppo e del branch master aggiornato e risolvere i conflitti
+- fare il push nel vostro fork su github della versione fixata che ora avete nel branch master Locale
 - fare la pull request del vostro fork github al main repository github
 Per ulteriori informazioni: https://help.github.com/articles/using-pull-requests
