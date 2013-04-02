@@ -18,3 +18,18 @@ Procedura per Collaborare (_Fork & Pull Model_):
 - fare il push nel vostro fork su github della versione fixata che ora avete nel branch master Locale
 - fare la pull request del vostro fork github al main repository github
 Per ulteriori informazioni: https://help.github.com/articles/using-pull-requests
+
+
+**Debug SQL**
+
+Quando lavorate in debug con il **DB Postgre SQL** dovete sempre abilitare il LOGGING di tutte le transazioni, così che potere controllare il file log ogni volta che premete un bottone per vedere se la transazione è stata effettuata senza errori.
+
+ECCO LA PROCEDURA PER ABILITARLO:
+
+1) In your data/postgresql.conf file, change the log_statement setting to 'all'.
+
+2) make sure you have turned on the log_destination variable
+
+3) make sure you turn on the logging_collector
+
+4) also make sure that pg_log actually exists relative to your data directory, and that the postgres user can write to it.
