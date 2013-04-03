@@ -105,7 +105,7 @@ Modifiche da fare:
 
 **Task A3** - Creazione DB TABLE "template".
 
-    1.  Campo "id" -> integer (PRIMARY KEY)
+    1.  Campo "id" -> serial (PRIMARY KEY)
     2.  Campo "name" -> text
     3.  Campo "description" -> text
 
@@ -113,7 +113,7 @@ Modifiche da fare:
 
 **Task A4** - Creazione DB TABLE "template_area".
 
-    1. Campo "id" -> integer  (PRIMARY KEY)
+    1. Campo "id" -> serial (PRIMARY KEY)
     2. Campo "template_id" -> integer
     3. Campo "name" -> text
     4. Campo "description" -> text
@@ -132,13 +132,23 @@ Modifiche da fare:
 
 **Task A6** - Creazione DB TABLE "committee".
 
-    1. Campo "id" -> integer
+    1. Campo "id" -> serial (PRIMARY KEY)
     2. Campo "name" -> text
     3. Campo "description" -> text
     4. Campo "text_search_data" -> tsvector
 
 * Branch: ralzakark/committee
 * Done: Pannello creazione nomi commissioni
+
+**Task A7** - Creazione DB TABLE "committee_request".
+
+    1. PRIMARY KEY ("committee_id", "member_id", "issue_id")
+    2. Campo "committee_id" -> int4
+    3. Campo "member_id" -> int4
+    4. Campo "issue_id" -> int4
+
+* Branch: ralzakark/committee
+
 
 **Footnotes**
 ---------
