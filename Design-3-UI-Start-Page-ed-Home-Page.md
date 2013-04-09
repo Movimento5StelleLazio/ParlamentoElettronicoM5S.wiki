@@ -2,6 +2,8 @@
 
 _Nota: le combinazioni colore sono da definire. La sfumatura blu deve essere eliminata lasciando sfondo bianco. Il font utilizzato è l'Optima.
 
+**Regola Grafica:** _In generale i box con spigoli curvi sono BOTTONI da premere, mentre i box con spigoli retti sono box informativi._ 
+
 **START PAGE**
 
 **Task C1** - Creazione di una pagina addizionale che viene servita come Start Page di Liquid Feedback. In questa Start Page vi saranno 5 bottoni:
@@ -14,7 +16,7 @@ _Nota: le combinazioni colore sono da definire. La sfumatura blu deve essere eli
 
 Il bottone con l'ombra dovrà essere realizzato una volta per tutte. Sarà un oggetto dalla forma costante e ovunque nel sistema l'utente vedendolo saprà che è qualcosa da premere. Solo la forma può mutare di proporzioni per adattarsi al testo, mantenendo però dimensioni ampie per le interfacce Touch. Ogni bottone deve essere in pratica una versione deformata opportunamente dello stesso bottone giallo. 
 
-<a href="http://tinypic.com?ref=aw55pu" target="_blank"><img src="http://i49.tinypic.com/aw55pu.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=2ihw7kg" target="_blank"><img src="http://i46.tinypic.com/2ihw7kg.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 **HOME PAGE**
 
