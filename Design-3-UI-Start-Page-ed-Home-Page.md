@@ -4,8 +4,10 @@ _Nota: le combinazioni colore sono da definire. La sfumatura blu deve essere eli
 
 **START PAGE**
 
-**Task C1** - Creazione di una pagina addizionale che viene servita come Start Page di Liquid Feedback. In questa Start Page vi saranno 3 bottoni:
+**Task C1** - Creazione di una pagina addizionale che viene servita come Start Page di Liquid Feedback. In questa Start Page vi saranno 5 bottoni:
 
+- CORREGGI LA TUA POSIZIONE
+- SEGNALA DATO SOSPETTO
 - ASSEMBLEA REGIONE LAZIO
 - ASSEMBLEA INTERNA MOVIMENTO 5 STELLE 
 - GUIDA ALL'ISCRIZIONE
