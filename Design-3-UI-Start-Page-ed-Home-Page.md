@@ -2,7 +2,7 @@
 
 _Nota: le combinazioni colore sono da definire. La sfumatura blu deve essere eliminata lasciando sfondo bianco. Il font utilizzato è l'Optima.
 
-**Regola Grafica:** _In generale i box con spigoli curvi sono BOTTONI da premere, mentre i box con spigoli retti sono box informativi._ 
+**Regola di Comunicazione Grafica:** _In generale i riquadri con spigoli curvi sono BOTTONI da premere, mentre i riquadri con spigoli retti sono testi da leggere._ 
 
 **START PAGE**
 
