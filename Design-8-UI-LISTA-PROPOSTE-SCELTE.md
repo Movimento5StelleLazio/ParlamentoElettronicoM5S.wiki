@@ -1,4 +1,4 @@
-**Design 8 UI LISTA PROPOSTE SCELTE (LIVELLO 8)**
+**Design 8 UI LISTA PROPOSTE SCELTE (LIVELLO 5)**
 
 **Task H1** - Servire la pagina con la lista delle proposte ASSEMBLEA PUBBLICA LAZIO, PROPOSTE DEI CITTADINI nella fase IN CERCA DI SOSTENITORI.
 
