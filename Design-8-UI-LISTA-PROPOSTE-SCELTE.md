@@ -41,9 +41,10 @@
 
 **Task H9** - Servire la pagina con la lista delle proposte ASSEMBLEA INTERNA M5S LAZIO, PROPOSTE DEGLI ISCRITTI nella fase IN DISCUSSIONE (che include: in discussione, in votazione, in congelamento, in commissione e in voto su rapporto commissione).
 
+<a href="http://tinypic.com?ref=97uycp" target="_blank"><img src="http://i47.tinypic.com/97uycp.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
 
 **Task H10** - Servire la pagina con la lista delle proposte ASSEMBLEA INTERNA M5S LAZIO, PROPOSTE DEGLI ISCRITTI nella fase COMPLETATE O RITIRATE (che include: chiuse o annullate).
-
 
 
 
