@@ -46,6 +46,9 @@
 
 **Task H10** - Servire la pagina con la lista delle proposte ASSEMBLEA INTERNA M5S LAZIO, PROPOSTE DEGLI ISCRITTI nella fase COMPLETATE O RITIRATE (che include: chiuse o annullate).
 
+<a href="http://tinypic.com?ref=dexwmw" target="_blank"><img src="http://i49.tinypic.com/dexwmw.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+
 
 
 
