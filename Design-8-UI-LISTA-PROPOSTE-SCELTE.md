@@ -14,4 +14,4 @@
 
 **Task H4** - Servire la pagina con la lista delle proposte ASSEMBLEA PUBBLICA LAZIO, PROPOSTE DEGLI ELETTI nella fase IN DISCUSSIONE (che include: in discussione, in votazione, in congelamento, in commissione e in voto su rapporto commissione).
 
-<a href="http://tinypic.com?ref=10rpg7q" target="_blank"><img src="http://i48.tinypic.com/10rpg7q.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=x37pzn" target="_blank"><img src="http://i49.tinypic.com/x37pzn.png" border="0" alt="Image and video hosting by TinyPic"></a>
