@@ -1,4 +1,4 @@
-** DESIGN 6 - SCELTA AREE (LIVELLO 3)**
+**DESIGN 6 - SCELTA AREE (LIVELLO 3)**
 
 **Task F1** - Pagina di Scelta Area Tematica per Assemblea Pubblica Regione Lazio e Proposte dei CITTADINI 
 
