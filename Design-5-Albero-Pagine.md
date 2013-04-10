@@ -1,0 +1,12 @@
+**Albero Pagine**
+
+Considerando i bottoni come nodi, abbiamo il seguente albero delle pagine (con 4 livelli di nesting):
+
+**ASSEMBLEA PUBBLICA REGIONE LAZIO**
+
+<a href="http://tinypic.com?ref=wqtzt1" target="_blank"><img src="http://i46.tinypic.com/wqtzt1.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+**ASSEMBLEA PUBBLICA REGIONE LAZIO**
+
+<a href="http://tinypic.com?ref=14n3i9e" target="_blank"><img src="http://i47.tinypic.com/14n3i9e.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
