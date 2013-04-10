@@ -8,3 +8,6 @@
 
 <a href="http://tinypic.com?ref=1zofar7" target="_blank"><img src="http://i47.tinypic.com/1zofar7.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
+**Task H3** - Servire la pagina con la lista delle proposte ASSEMBLEA PUBBLICA LAZIO, PROPOSTE DEI CITTADINI nella fase COMPLETATE O RITIRATE (che include: chiuse o annullate).
+
+<a href="http://tinypic.com?ref=2zgsuvc" target="_blank"><img src="http://i45.tinypic.com/2zgsuvc.png" border="0" alt="Image and video hosting by TinyPic"></a>
