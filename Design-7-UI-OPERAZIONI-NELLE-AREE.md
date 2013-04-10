@@ -1,6 +1,9 @@
-**Design 7 UI OPERAZIONI NELLE AREE**
+**Design 7 UI OPERAZIONI NELLE AREE - LIVELLO 4**
 
-**Task G1** - SERVIRE PAGINA CON BOTTONI OPZIONI Assemblea Pubblica, Proposte Cittadini
+**Task G1** - SERVIRE PAGINA CON BOTTONI OPZIONI Assemblea Pubblica Lazio, Proposte dei CITTADINI
 
 <a href="http://tinypic.com?ref=28ai981" target="_blank"><img src="http://i50.tinypic.com/28ai981.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
+**Task G2** - SERVIRE PAGINA CON BOTTONI OPZIONI Assemblea Pubblica Lazio, Proposte degli ELETTI
+
+<a href="http://tinypic.com?ref=iwt7h4" target="_blank"><img src="http://i50.tinypic.com/iwt7h4.png" border="0" alt="Image and video hosting by TinyPic"></a>
