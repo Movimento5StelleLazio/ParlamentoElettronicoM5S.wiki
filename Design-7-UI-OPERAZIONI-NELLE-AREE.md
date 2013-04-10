@@ -11,3 +11,7 @@
 **Task G3** - SERVIRE PAGINA CON BOTTONI OPZIONI Assemblea Pubblica Lazio, Proposte ALTRI GRUPPI POLITICI
 
 <a href="http://tinypic.com?ref=2nve4b8" target="_blank"><img src="http://i48.tinypic.com/2nve4b8.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+**Task G4** - SERVIRE PAGINA CON BOTTONI OPZIONI Assemblea Interna M5S, Proposte degli ISCRITTI M5S
+
+<a href="http://tinypic.com?ref=rcm43c" target="_blank"><img src="http://i46.tinypic.com/rcm43c.png" border="0" alt="Image and video hosting by TinyPic"></a>
