@@ -34,6 +34,19 @@
 <a href="http://tinypic.com?ref=353eh6g" target="_blank"><img src="http://i50.tinypic.com/353eh6g.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
+**Task H8** - Servire la pagina con la lista delle proposte ASSEMBLEA INTERNA M5S LAZIO, PROPOSTE DEGLI ISCRITTI nella fase  IN CERCA DI SOSTENITORI.
+
+<a href="http://tinypic.com?ref=2lsi9gy" target="_blank"><img src="http://i46.tinypic.com/2lsi9gy.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+
+**Task H9** - Servire la pagina con la lista delle proposte ASSEMBLEA INTERNA M5S LAZIO, PROPOSTE DEGLI ISCRITTI nella fase IN DISCUSSIONE (che include: in discussione, in votazione, in congelamento, in commissione e in voto su rapporto commissione).
+
+
+**Task H10** - Servire la pagina con la lista delle proposte ASSEMBLEA INTERNA M5S LAZIO, PROPOSTE DEGLI ISCRITTI nella fase COMPLETATE O RITIRATE (che include: chiuse o annullate).
+
+
+
+
 
 
 
