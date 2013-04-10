@@ -29,6 +29,10 @@
 <a href="http://tinypic.com?ref=29nxs03" target="_blank"><img src="http://i46.tinypic.com/29nxs03.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
+**Task H7** - Servire la pagina con la lista delle proposte ASSEMBLEA PUBBLICA LAZIO, PROPOSTE DEGLI ALTRI GRUPPI POLITICI nella fase COMPLETATE O RITIRATE (che include: chiuse o annullate).
+
+<a href="http://tinypic.com?ref=353eh6g" target="_blank"><img src="http://i50.tinypic.com/353eh6g.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
 
 
 
