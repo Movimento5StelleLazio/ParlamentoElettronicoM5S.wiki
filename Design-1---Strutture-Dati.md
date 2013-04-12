@@ -19,13 +19,13 @@ Modifiche da fare:
 **Task A1** - DB TABLE "member" :
 
     1. Campo da aggiungere: "codice_fiscale"
-* Branch: ralzakark/codice_fiscale
+* Branch: test
 * Datatype: varchar(16)
 * Done: Implementato. Editabile dal pannello admin. Controllo applicativo su lunghezza, forzato uppercase * in fase di salvataggio.
 * TODO: Creare constraint sul db per il check del carattere di controllo del CF
 
     2.  Campo da aggiungere: "rsa_public_key"
-* Branch: ralzakark/campi_2
+* Branch: test
 * Datatype: bytea
 
     3.  Campo da aggiungere: "m5sid"
@@ -34,18 +34,19 @@ Modifiche da fare:
 
     4.  Campo da aggiungere: "certification_level" (0 = non certificato, 1 =
         certificato, 2 = pec, 3 = token)
-* Branch: ralzakark/campi_2
+* Branch: test
 * Datatype: integer
 
     5.  Campo da aggiungere: "token_serial"
-* Branch: ralzakark/campi_2
+* Branch: test
 * Datatype: text
 
     6.  Campo da aggiungere: "PEC_public_key"
+* Branch: test
 * Datatype: bytea
 
     7.  Campo da aggiungere: "eletto" (yes or no)
-* Branch: ralzakark/campi_1
+* Branch: test
 * Datatype: boolean
 * Done: Implementato. Editabile dal pannello admin.
 * TBD: Stabilire se deve essere implementato solo tramite tabella unit_elected (unit_id, member_id)
@@ -109,7 +110,7 @@ Modifiche da fare:
     2.  Campo "name" -> text
     3.  Campo "description" -> text
 
-* Branch: ralzakark/template
+* Branch: test
 
 **Task A4** - Creazione DB TABLE "template_area".
 
@@ -119,7 +120,7 @@ Modifiche da fare:
     4. Campo "description" -> text
     5. Campo "active" -> boolean
 
-* Branch: ralzakark/template
+* Branch: test
 
 **Task A5** - Creazione DB TABLE "template_area_allowed_policy".
 
@@ -128,7 +129,7 @@ Modifiche da fare:
     3. Campo "policy_id" -> int4
     4. Campo "active" -> boolean
 
-* Branch: ralzakark/template
+* Branch: test
 
 **Task A6** - Creazione DB TABLE "committee".
 
@@ -149,6 +150,18 @@ Modifiche da fare:
 
 * Branch: ralzakark/committee
 
+**Task A8** - Creazione DB TABLE "member_login".
+
+    1. PRIMARY KEY ("member_id", "login_time")
+    2. Campo "member_id" -> int4
+    3. Campo "login_time" -> timestamp with time zone
+    4. Campo "geolat" -> numeric(10,8)
+    5. Campo "geolng" -> numeric(11,8)
+    6. Campo "browser" -> text
+    7. Campo "os" -> text
+
+* Branch: test
+* Done: Registrazione posizione e timestamp del login utente
 
 **Footnotes**
 ---------
