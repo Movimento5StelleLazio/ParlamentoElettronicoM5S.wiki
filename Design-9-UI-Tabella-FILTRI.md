@@ -5,7 +5,7 @@ Questa tabella riporta le opzioni filtri disponibili nelle varie pagine (dove ne
 
 <a href="http://tinypic.com?ref=28uk46x" target="_blank"><img src="http://i46.tinypic.com/28uk46x.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-Versione PDF: https://pdfzen.com/a1ad56
+Versione PDF: https://pdfzen.com/e1df4c
 
 Per i filtri vi sono 3 macro categorie di proposte: 
 - **Categoria 1** - fase IN CERCA DI SOSTENITORI (include: nuova)
