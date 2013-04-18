@@ -7,6 +7,11 @@ Questa tabella riporta le opzioni filtri disponibili nelle varie pagine (dove ne
 
 Versione PDF: https://pdfzen.com/a1ad56
 
+Per i filtri vi sono 3 macro fasi: 
+**Categoria 1** - fase IN CERCA DI SOSTENITORI (include: nuova)
+**Categoria 2** - fase IN DISCUSSIONE (include: in discussione, in votazione, in congelamento, in commissione e in voto su rapporto commissione).
+**Categoria 3** - fase COMPLETATE O RITIRATE (che include: chiuse o annullate).
+
 Il riquadro filtri completo è così visualizzato (vedi DESIGN UI 2):
 
 <a href="http://tinypic.com?ref=2afeeix" target="_blank"><img src="http://i50.tinypic.com/2afeeix.png" border="0" alt="Image and video hosting by TinyPic"></a>
