@@ -4,7 +4,7 @@ _Nota: le combinazioni colore sono da definire. La sfumatura blu deve essere eli
 
 **Regola di Comunicazione Grafica:** _In generale i riquadri con spigoli curvi sono BOTTONI da premere, mentre i riquadri con spigoli retti sono testi da leggere._ 
 
-**START PAGE**
+**START PAGE (LIVELLO 1)**
 
 **Task C1** - Creazione di una pagina addizionale che viene servita come Start Page di Liquid Feedback. In questa Start Page vi saranno 5 bottoni:
 
@@ -18,7 +18,7 @@ Il bottone con l'ombra dovrà essere realizzato una volta per tutte. Sarà un og
 
 <a href="http://tinypic.com?ref=2ihw7kg" target="_blank"><img src="http://i46.tinypic.com/2ihw7kg.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-**HOME PAGE**
+**HOME PAGE (LIVELLO 2)**
 
 **Task C2** - Una volta scelta l'assemblea a cui si vuole partecipare nella Start Page, premendo il bottone viene servita la pagina dell'utente, con visualizzate 4 OPZIONI, un Bottone FILTRI e la Lista delle Proposte divisa in due colonne (proposte votate, e proposte fatte) elencate in ordine cronologico. Scorrendo la pagina nuove proposte vengono caricate automaticamente e aggiunte alla lista.
 
