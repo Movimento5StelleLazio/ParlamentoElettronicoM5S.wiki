@@ -59,4 +59,4 @@ NOTA: Se non si è utenti ELETTI, la sola opzione disponibile è la prima, e si 
 
 **Task M12** - **Wizard Step 12** - FASE FINALE VERIFICA
 
-<a href="http://tinypic.com?ref=2poccbn" target="_blank"><img src="http://i38.tinypic.com/2poccbn.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://i37.tinypic.com/1zplc86.png" target="_blank"><img src="http://i38.tinypic.com/2poccbn.png" border="0" alt="Image and video hosting by TinyPic"></a>
