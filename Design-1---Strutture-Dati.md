@@ -167,37 +167,37 @@ Modifiche da fare:
 **Task A9** - DB TABLE "issue"
 
  1.  Campo da aggiungere: "issue_full_title" (TITOLO QUESTIONE)
-* Datatype: text
+     Datatype: text
 
 
  2.  Campo da aggiungere: "issue_brief_description" (DESCRIZIONE QUESTIONE )
-* Datatype: text
+     Datatype: text
 
 
  3.  Campo da aggiungere: "issue_keywords" (PAROLE CHIAVE QUESTIONE )
-* Datatype: text
+     Datatype: text
 
 
  4.  Campo da aggiungere: "issue_problem_description" (DESCRIZIONE PROBLEMA )
-* Datatype: text
+     Datatype: text
 
  5.  Campo da aggiungere: "issue_target_description" (DESCRIZIONE OBIETTIVO )
-* Datatype: text
+     Datatype: text
 
 
 
 
 **Task A10** - DB TABLE "initiative"
  1.  Campo da aggiungere: "initiative_full_title" (TITOLO PROPOSTA)
-* Datatype: text
+     Datatype: text
 
 
  2.  Campo da aggiungere: "initiative_brief_description" (DESCRIZIONE PROPOSTA )
-* Datatype: text
+     Datatype: text
 
 
  3.  Campo da aggiungere: "initiative_competence_fields" (AREE DI COMPETENZA TECNICA)
-* Datatype: text
+     Datatype: text
 
 
 
