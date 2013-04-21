@@ -188,17 +188,19 @@ Modifiche da fare:
 
 
 **Task A10** - DB TABLE "initiative"
- 1.  Campo da aggiungere: "initiative_full_title" (TITOLO PROPOSTA)
+ 1.  Campo da aggiungere: "full_title" (TITOLO PROPOSTA)
      Datatype: text
 
 
- 2.  Campo da aggiungere: "initiative_brief_description" (DESCRIZIONE PROPOSTA )
+ 2.  Campo da aggiungere: "brief_description" (DESCRIZIONE PROPOSTA )
      Datatype: text
 
 
- 3.  Campo da aggiungere: "initiative_competence_fields" (AREE DI COMPETENZA TECNICA)
+ 3.  Campo da aggiungere: "competence_fields" (AREE DI COMPETENZA TECNICA)
      Datatype: text
 
+ 4.  Campo da aggiungere: "authored_other_political_groups" (AVANZATA DA ALTRI GRUPPI POLITICI)
+     Datatype: boolean
 
 
 **Footnotes**
