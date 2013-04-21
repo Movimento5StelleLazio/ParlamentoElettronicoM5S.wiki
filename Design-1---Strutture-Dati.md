@@ -163,5 +163,36 @@ Modifiche da fare:
 * Branch: test
 * Done: Registrazione posizione e timestamp del login utente
 
+
+**Task A9** - DB TABLE "Issue"
+
+ 1.  Campo da aggiungere: "issue_full_title" (TITOLO QUESTIONE)
+* Datatype: text
+
+ 2.  Campo da aggiungere: "issue_brief_description" (DESCRIZIONE QUESTIONE )
+* Datatype: text
+
+ 3.  Campo da aggiungere: "issue_keywords" (PAROLE CHIAVE QUESTIONE )
+* Datatype: text
+
+ 4.  Campo da aggiungere: "issue_problem_description" (DESCRIZIONE PROBLEMA )
+* Datatype: text
+
+ 5.  Campo da aggiungere: "issue_target_description" (DESCRIZIONE OBIETTIVO )
+* Datatype: text
+
+
+
+**Task A10** - DB TABLE "Initiative"
+ 1.  Campo da aggiungere: "initiative_full_title" (TITOLO PROPOSTA)
+* Datatype: text
+
+ 2.  Campo da aggiungere: "initiative_brief_description" (DESCRIZIONE PROPOSTA )
+* Datatype: text
+
+ 3.  Campo da aggiungere: "initiative_competence_fields" (AREE DI COMPETENZA TECNICA)
+* Datatype: text
+
+
 **Footnotes**
 ---------
