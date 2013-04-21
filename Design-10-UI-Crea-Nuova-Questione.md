@@ -1,4 +1,4 @@
-**DESIGN 9 UI - WIZARD PER CREARE NUOVE QUESTIONI (Livello 4)**
+**DESIGN 10 UI - WIZARD PER CREARE NUOVE QUESTIONI (Livello 4)**
 
 Se al Livello 2 si seleziona l'opzione "SCRIVI UNA TUA PROPOSTA" viene prima servita la pagina di Livello 3 per la scelta dell'area tematica, ed una volta scelta l'area tematica viene servita una pagina web con un **Wizard** per la creazione di una nuova proposta, che avanza attraverso 12 schede di input.
 
