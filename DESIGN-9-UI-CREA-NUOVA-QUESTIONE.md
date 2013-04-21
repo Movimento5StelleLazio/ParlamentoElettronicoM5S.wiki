@@ -36,7 +36,7 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 
 NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilitato e sotto il campo di testo appare in rosso: "QUESTO TITOLO ESISTE GIA'. INSERISCI UN ALTRO TITOLO".
 
-<a href="http://tinypic.com?ref=2qd65ac" target="_blank"><img src="http://i33.tinypic.com/2qd65ac.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=124zc4z" target="_blank"><img src="http://i35.tinypic.com/124zc4z.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 **Task M8** - **Wizard Step 8** - DESCRIZIONE PROPOSTA
 
