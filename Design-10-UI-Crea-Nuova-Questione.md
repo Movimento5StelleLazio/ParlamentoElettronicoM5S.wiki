@@ -55,7 +55,8 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 
 NOTA: Se non si è utenti ELETTI, la sola opzione disponibile è la prima, e si può solo premere il tasto per passare alla prossima fase. 
 
-<a href="http://tinypic.com?ref=2eob2fc" target="_blank"><img src="http://i36.tinypic.com/2eob2fc.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=2wdq4xc" target="_blank"><img src="http://i38.tinypic.com/2wdq4xc.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
 
 **Task M12** - **Wizard Step 12** - FASE FINALE VERIFICA
 
