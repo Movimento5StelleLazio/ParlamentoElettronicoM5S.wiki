@@ -56,10 +56,10 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 Tre radio buttons custom (cerchi in rilievo che devono apparire bottoni) sono associati alle tre scelte:
 
 - CITTADINI
-- ELETTI <Del Movimento 5 Stelle> 
+- ELETTI Del Movimento 5 Stelle 
 - ALTRI GRUPPI POLITICI
 
-Il testo tra <> deve essere customizzabile nel preset di installazione di liquid.
+Il testo "del movimento 5 stelle" deve essere customizzabile nel preset di installazione di liquid.
 
 NOTA: Se non si è utenti ELETTI, la sola opzione disponibile è la prima, e si può solo premere il tasto per passare alla prossima fase. 
 
