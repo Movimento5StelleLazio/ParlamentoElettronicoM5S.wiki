@@ -53,6 +53,14 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 
 **Task M11** - **Wizard Step 11** - SCELTA AUTORE PROPOSTA
 
+Tre radio buttons custom (cerchi in rilievo che devono apparire bottoni) sono associati alle tre scelte:
+
+- CITTADINI
+- ELETTI <Del Movimento 5 Stelle> 
+- ALTRI GRUPPI POLITICI
+
+Il testo tra <> deve essere customizzabile nel preset di installazione di liquid.
+
 NOTA: Se non si è utenti ELETTI, la sola opzione disponibile è la prima, e si può solo premere il tasto per passare alla prossima fase. 
 
 <a href="http://tinypic.com?ref=2wdq4xc" target="_blank"><img src="http://i38.tinypic.com/2wdq4xc.png" border="0" alt="Image and video hosting by TinyPic"></a>
@@ -60,4 +68,4 @@ NOTA: Se non si è utenti ELETTI, la sola opzione disponibile è la prima, e si 
 
 **Task M12** - **Wizard Step 12** - FASE FINALE VERIFICA
 
-<a href="http://i37.tinypic.com/1zplc86.png" target="_blank"><img src="http://i38.tinypic.com/2poccbn.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=350a2y1" target="_blank"><img src="http://i33.tinypic.com/350a2y1.png" border="0" alt="Image and video hosting by TinyPic"></a>
