@@ -53,7 +53,7 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 
 **Task M11** - **Wizard Step 11** - SCELTA AUTORE PROPOSTA
 
-Tre radio buttons custom (cerchi in rilievo che devono apparire bottoni) sono associati alle tre scelte:
+Tre radio buttons custom (cerchi in rilievo che devono apparire bottoni) sono associati alle tre scelte, e solo uno è selezionabile alla volta:
 
 - CITTADINI
 - ELETTI Del Movimento 5 Stelle 
