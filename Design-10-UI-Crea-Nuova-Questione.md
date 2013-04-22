@@ -48,7 +48,7 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 
 **Task M10** - **Wizard Step 10** - AREE DI COMPETENZA TECNICA
 
-La scelta è dalla lista delle aree di competenza. La lista delle aree di competenza è configurabile ed è parte del PRESET di installazione.
+La scelta è dalla lista delle aree di competenza. La lista delle aree di competenza è configurabile dall'admin ed è parte del PRESET di installazione.
 
 <a href="http://tinypic.com?ref=dw3l87" target="_blank"><img src="http://i35.tinypic.com/dw3l87.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
