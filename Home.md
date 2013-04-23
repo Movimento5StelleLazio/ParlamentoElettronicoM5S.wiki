@@ -6,6 +6,8 @@ https://pdfzen.com/26b80e
 This project is a fork of:
 http://www.public-software-group.org/liquid_feedback_frontend
 
+Wiki con i task da realizzare:
+https://github.com/Movimento5StelleLazio/ParlamentoElettronicoM5S/wiki/_pages
 
 Per i collaboratori:
 
