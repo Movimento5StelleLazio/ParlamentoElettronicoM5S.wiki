@@ -166,42 +166,19 @@ Modifiche da fare:
 
 **Task A9** - DB TABLE "issue"
 
- 1.  Campo da aggiungere: "issue_full_title" (TITOLO QUESTIONE)
-     Datatype: text
-
-
- 2.  Campo da aggiungere: "issue_brief_description" (DESCRIZIONE QUESTIONE )
-     Datatype: text
-
-
- 3.  Campo da aggiungere: "issue_keywords" (PAROLE CHIAVE QUESTIONE )
-     Datatype: text
-
-
- 4.  Campo da aggiungere: "issue_problem_description" (DESCRIZIONE PROBLEMA )
-     Datatype: text
-
- 5.  Campo da aggiungere: "issue_target_description" (DESCRIZIONE OBIETTIVO )
-     Datatype: text
-
-
-
+ 1.  Campo "title" (TITOLO QUESTIONE) Datatype: text
+ 2.  Campo "brief_description" (DESCRIZIONE QUESTIONE ) Datatype: text
+ 3.  Campo "keywords" (PAROLE CHIAVE QUESTIONE ) Datatype: tsvector
+ 4.  Campo "problem_description" (DESCRIZIONE PROBLEMA ) Datatype: text
+ 5.  Campo "aim_description" (DESCRIZIONE OBIETTIVO ) Datatype: text
 
 **Task A10** - DB TABLE "initiative"
- 1.  Campo da aggiungere: "full_title" (TITOLO PROPOSTA)
-     Datatype: text
+ 1.  Campo "title" (TITOLO PROPOSTA) Datatype: text
+ 2.  Campo "brief_description" (DESCRIZIONE PROPOSTA ) Datatype: text
+ 3.  Campo "competence_fields" (AREE DI COMPETENZA TECNICA) Datatype: text
+ 4.  Campo "author_type" (TIPOLOGIA AUTORE) Datatype: author_type ( ENUM = {'elected', 'other'} )
 
-
- 2.  Campo da aggiungere: "brief_description" (DESCRIZIONE PROPOSTA )
-     Datatype: text
-
-
- 3.  Campo da aggiungere: "competence_fields" (AREE DI COMPETENZA TECNICA)
-     Datatype: text
-
- 4.  Campo da aggiungere: "authored_other_political_groups" (AVANZATA DA ALTRI GRUPPI POLITICI)
-     Datatype: boolean
-
+* Branch: test
 
 **Footnotes**
 ---------
