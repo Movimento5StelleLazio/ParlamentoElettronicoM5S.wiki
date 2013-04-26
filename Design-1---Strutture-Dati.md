@@ -166,17 +166,20 @@ Modifiche da fare:
 
 **Task A9** - DB TABLE "issue"
 
- 1.  Campo "title" (TITOLO QUESTIONE) Datatype: text
- 2.  Campo "brief_description" (DESCRIZIONE QUESTIONE ) Datatype: text
- 3.  Campo "keywords" (PAROLE CHIAVE QUESTIONE ) Datatype: tsvector
- 4.  Campo "problem_description" (DESCRIZIONE PROBLEMA ) Datatype: text
- 5.  Campo "aim_description" (DESCRIZIONE OBIETTIVO ) Datatype: text
+    1.  Campo "title" (TITOLO QUESTIONE) Datatype: text
+    2.  Campo "brief_description" (DESCRIZIONE QUESTIONE ) Datatype: text
+    3.  Campo "keywords" (PAROLE CHIAVE QUESTIONE ) Datatype: tsvector
+    4.  Campo "problem_description" (DESCRIZIONE PROBLEMA ) Datatype: text
+    5.  Campo "aim_description" (DESCRIZIONE OBIETTIVO ) Datatype: text
+
+* Branch: test
 
 **Task A10** - DB TABLE "initiative"
- 1.  Campo "title" (TITOLO PROPOSTA) Datatype: text
- 2.  Campo "brief_description" (DESCRIZIONE PROPOSTA ) Datatype: text
- 3.  Campo "competence_fields" (AREE DI COMPETENZA TECNICA) Datatype: text
- 4.  Campo "author_type" (TIPOLOGIA AUTORE) Datatype: author_type ( ENUM = {'elected', 'other'} )
+
+    1.  Campo "title" (TITOLO PROPOSTA) Datatype: text
+    2.  Campo "brief_description" (DESCRIZIONE PROPOSTA ) Datatype: text
+    3.  Campo "competence_fields" (AREE DI COMPETENZA TECNICA) Datatype: text
+    4.  Campo "author_type" (TIPOLOGIA AUTORE) Datatype: author_type ( ENUM = {'elected', 'other'} )
 
 * Branch: test
 
