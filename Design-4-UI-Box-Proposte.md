@@ -25,5 +25,11 @@ Le fasi sono così mappate:<br>
 6 -  VOTAZIONE RAPPORTO COMMISSIONE --> Votazione<br>
 7 -  FINE  --> Terminata<br>
 
+Il Box proposte è il seguente:
+
 <a href="http://tinypic.com?ref=aywtp5" target="_blank"><img src="http://i42.tinypic.com/aywtp5.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
+NOTA: La barra "IL TUO VOTO E'..." appare solo se la proposta ha raggiunto la fase FINE. Il SI o il NO dipendono dalla proposta vincente.
+1) Se l'utente ha ordinato la proposta vincente nell'area verde superiore (zona favorevole) è SI.
+2) Se l'utente ha ordinato la proposta vincente nell'area grigia centrale (zona neutrale) è SI.
+3) Se l'utente ha ordinato la proposta vincente nell'area rossa inferiore (zona contraria) è NO.
