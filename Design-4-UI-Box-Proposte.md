@@ -31,6 +31,7 @@ Il Box proposte è il seguente:
 
 NOTA: Il box in basso a destra "IL TUO VOTO E'..." appare solo se la proposta ha raggiunto la fase FINE.
 Il SI o il NO dipendono dalla proposta vincente, in questo modo:
-1) Se l'utente ha ordinato la proposta vincente nell'area verde superiore (zona favorevole) è SI.
-2) Se l'utente ha ordinato la proposta vincente nell'area grigia centrale (zona neutrale) è SI.
-3) Se l'utente ha ordinato la proposta vincente nell'area rossa inferiore (zona contraria) è NO.
+- 1) Se l'utente ha ordinato la proposta vincente nell'area verde superiore (zona favorevole) è SI.
+- 2) Se l'utente ha ordinato la proposta vincente nell'area grigia centrale (zona neutrale) è SI.
+- 3) Se l'utente ha ordinato la proposta vincente nell'area rossa inferiore (zona contraria) è NO.
+
