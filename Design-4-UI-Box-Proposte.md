@@ -25,4 +25,5 @@ Le fasi sono così mappate:<br>
 6 -  VOTAZIONE RAPPORTO COMMISSIONE --> Votazione<br>
 7 -  FINE  --> Terminata<br>
 
-<a href="http://tinypic.com?ref=28kh7k6" target="_blank"><img src="http://i46.tinypic.com/28kh7k6.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=aywtp5" target="_blank"><img src="http://i42.tinypic.com/aywtp5.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
