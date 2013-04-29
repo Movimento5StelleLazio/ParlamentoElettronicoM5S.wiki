@@ -27,11 +27,10 @@ Le fasi sono così mappate:<br>
 
 Il Box proposte è il seguente:
 
-<a href="http://tinypic.com?ref=aywtp5" target="_blank"><img src="http://i42.tinypic.com/aywtp5.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=2bsfgm" target="_blank"><img src="http://i39.tinypic.com/2bsfgm.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 NOTA: Il box in basso a destra "IL TUO VOTO E'..." appare solo se la proposta ha raggiunto la fase FINE.
 Il SI o il NO dipendono dalla proposta vincente, in questo modo:
 - 1) Se l'utente ha ordinato la proposta vincente nell'area verde superiore (zona favorevole) è SI.
 - 2) Se l'utente ha ordinato la proposta vincente nell'area grigia centrale (zona neutrale) è SI.
 - 3) Se l'utente ha ordinato la proposta vincente nell'area rossa inferiore (zona contraria) è NO.
-
