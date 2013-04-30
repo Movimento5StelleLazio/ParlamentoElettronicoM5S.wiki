@@ -44,7 +44,7 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 
 **Task M9** - **Wizard Step 9** - TESTO PROPOSTA
 
-<a href="http://tinypic.com?ref=28ludc4" target="_blank"><img src="http://i34.tinypic.com/28ludc4.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=25itbbc" target="_blank"><img src="http://i39.tinypic.com/25itbbc.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 **Task M10** - **Wizard Step 10** - AREE DI COMPETENZA TECNICA
 
