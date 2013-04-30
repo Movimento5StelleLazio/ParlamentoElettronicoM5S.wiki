@@ -50,7 +50,7 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 
 La scelta è dalla lista delle aree di competenza. La lista delle aree di competenza è configurabile dall'admin ed è parte del PRESET di installazione.
 
-<a href="http://tinypic.com?ref=2h3q5fo" target="_blank"><img src="http://i40.tinypic.com/2h3q5fo.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=347ibeb" target="_blank"><img src="http://i44.tinypic.com/347ibeb.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
 **Task M11** - **Wizard Step 11** - SCELTA AUTORE PROPOSTA
@@ -70,4 +70,4 @@ NOTA: Se non si è utenti ELETTI, la sola opzione disponibile è la prima, e si 
 
 **Task M12** - **Wizard Step 12** - FASE FINALE VERIFICA
 
-<a href="http://tinypic.com?ref=2ag0ln8" target="_blank"><img src="http://i41.tinypic.com/2ag0ln8.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=30aul1s" target="_blank"><img src="http://i43.tinypic.com/30aul1s.png" border="0" alt="Image and video hosting by TinyPic"></a>
