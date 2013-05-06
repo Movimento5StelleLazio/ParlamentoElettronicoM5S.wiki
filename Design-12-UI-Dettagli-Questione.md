@@ -1,0 +1,18 @@
+**DESIGN 12 UI - Dettagli Questione. (Livello 5)**
+
+**Task P1** - **DETTAGLI QUESTIONE - FASE RICERCA SOSTENITORI** : Se da qualsiasi lista di Questioni si seleziona il bottone "Dettagli" relativo ad una questione, viene servita la pagina con i dettagli della questione (vedi layout). 
+
+A differenza del layout originale di liquid qui:
+* Vi sono i campi della Issue in più (titolo, keywords, aree competenza, problema, obiettivo).
+* manca il terzo riquadro con i dettagli della Initiative (la Proposta) selezionata, che verrà visualizzata in una pagina a parte.
+* le aree di competenza non sono visualizzate direttamente, ma vengono visualizzate le sotto discipline associate.
+* aree e keywords sono bottoni che rimandano alla pagina elenco proposte dell'area in cui ci si trova, con attivato il filtro relativo alle Questioni che contengono la keyword o l'area premuta.
+* le operazioni che nel liquid originale si compivano selezionando i link ora sono sostituite da bottoni
+* i riquadri di testo sono scrollabili per poter ospitare testi di qualsiasi lunghezza
+* i testi delle Initiatives (Proposte) sono accompagnate da un sottotitolo, che corrisponde alla descrizione breve della proposta.
+* La linea del quorum si estende per tutto il riquadro, che contiene tutte le proposte. 
+* Il riquadro proposte se raggiunge un limite (max 20 proposte) fa comparire un bottone "carica altre proposte", che se premuto allunga la lista aggiungendo altri 20 elementi.
+
+<a href="http://tinypic.com?ref=htvchu" target="_blank"><img src="http://i39.tinypic.com/htvchu.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+
