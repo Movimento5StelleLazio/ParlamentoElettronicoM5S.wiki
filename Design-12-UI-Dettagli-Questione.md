@@ -3,6 +3,7 @@
 **Task P1** - **DETTAGLI QUESTIONE - FASE RICERCA SOSTENITORI** : Se da qualsiasi lista di Questioni si seleziona il bottone "Dettagli" relativo ad una questione, viene servita la pagina con i dettagli della questione (vedi layout). 
 
 A differenza del layout originale di liquid qui:
+* Sopra il riquadro della Issue (Questione) si trova la BARRA DELLE FASI, con la freccia gialla posizionata sulla prima casella "Ricerca Sostenitori".
 * Vi sono i campi della Issue in più (titolo, keywords, aree competenza, problema, obiettivo).
 * manca il terzo riquadro con i dettagli della Initiative (la Proposta) selezionata, che verrà visualizzata in una pagina a parte.
 * le aree di competenza non sono visualizzate direttamente, ma vengono visualizzate le sotto discipline associate.
