@@ -14,6 +14,7 @@ A differenza del layout originale di liquid qui:
 * Il riquadro proposte se raggiunge un limite (max 20 proposte) fa comparire un bottone "carica altre proposte", che se premuto allunga la lista aggiungendo altri 20 elementi.
 * Vi è l'opzione di ordinare le Initiative (Proposte) sia per sostenitori che cronologicamente (data di creazione)
 * E' possibile condividere la pagina anche sul proprio wall Facebook con un semplice click. L'opzione da usare è la pop-up javascript per lo SHARE on Facebook con commento: https://developers.facebook.com/docs/reference/plugins/share-links/ .
+* Sul bottone "Leggi" di ogni initiative (Proposta) vi sono delle icone di notifica. I tipi sono 2. Il primo ha la scritta "Nuova" e appare se l'iniziativa non è mai stata letta dall'utente. La seconda ha la scritta "n Eventi", dove n è il numero di eventi accaduti alla specifica Initiative (Proposta) dall'ultima volta che l'utente ha acceduto a quella specifica pagina della Proposta premendo il bottone LEGGI. 
 
 <a href="http://tinypic.com?ref=htvchu" target="_blank"><img src="http://i39.tinypic.com/htvchu.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
