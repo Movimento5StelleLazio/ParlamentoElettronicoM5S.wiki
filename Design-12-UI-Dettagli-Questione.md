@@ -12,6 +12,7 @@ A differenza del layout originale di liquid qui:
 * i testi delle Initiatives (Proposte) sono accompagnate da un sottotitolo, che corrisponde alla descrizione breve della proposta.
 * La linea del quorum si estende per tutto il riquadro, che contiene tutte le proposte. 
 * Il riquadro proposte se raggiunge un limite (max 20 proposte) fa comparire un bottone "carica altre proposte", che se premuto allunga la lista aggiungendo altri 20 elementi.
+* Vi è l'opzione di ordinare le Initiative (Proposte) sia per sostenitori che cronologicamente (data di creazione)
 
 <a href="http://tinypic.com?ref=htvchu" target="_blank"><img src="http://i39.tinypic.com/htvchu.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
