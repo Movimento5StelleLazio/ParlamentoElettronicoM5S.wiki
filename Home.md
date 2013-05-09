@@ -35,3 +35,9 @@ ECCO LA PROCEDURA PER ABILITARLO:
 3) make sure you turn on the logging_collector
 
 4) also make sure that pg_log actually exists relative to your data directory, and that the postgres user can write to it.
+
+
+**Compatibilità Cross Browser Mobile**
+Due guide da seguire per la compatibilità mobile:
+Dispositivi APPLE iOS : https://developer.apple.com/library/safari/#technotes/tn2010/tn2262/index.html
+Dispositivi ANDROID : http://developer.android.com/guide/webapps/targeting.html
