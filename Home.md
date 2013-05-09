@@ -38,7 +38,7 @@ ECCO LA PROCEDURA PER ABILITARLO:
 
 
 
-<bc>
+<B>
 **Compatibilità Cross Browser Mobile**
 
 Due guide da seguire per la compatibilità mobile:
