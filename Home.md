@@ -38,8 +38,9 @@ ECCO LA PROCEDURA PER ABILITARLO:
 
 
 
-
+<bc>
 **Compatibilità Cross Browser Mobile**
+
 Due guide da seguire per la compatibilità mobile:
 
 Dispositivi APPLE iOS : https://developer.apple.com/library/safari/#technotes/tn2010/tn2262/index.html
