@@ -37,6 +37,8 @@ ECCO LA PROCEDURA PER ABILITARLO:
 4) also make sure that pg_log actually exists relative to your data directory, and that the postgres user can write to it.
 
 
+
+
 **Compatibilità Cross Browser Mobile**
 Due guide da seguire per la compatibilità mobile:
 
