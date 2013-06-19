@@ -50,7 +50,7 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 
 La scelta è dalla lista delle aree di competenza. La lista delle aree di competenza è configurabile dall'admin ed è parte del PRESET di installazione. Le aree di competenza che si possono assegnare alla questione sono un minimo di 1 e un massimo di 4. Almeno un bottone checkbox dei 4 deve essere quindi sempre selezionato e apparire premuto. La lista relativa alla scelta dell'area di competenza di quel bottone diviene grigia e inattiva se il bottone è non selezionato. Altrimenti diviene di colore normale e interattiva. 
 
-<a href="http://tinypic.com?ref=347ibeb" target="_blank"><img src="http://i44.tinypic.com/347ibeb.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=s4p0uq" target="_blank"><img src="http://i44.tinypic.com/s4p0uq.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
 **Task M11** - **Wizard Step 11** - SCELTA AUTORE PROPOSTA
