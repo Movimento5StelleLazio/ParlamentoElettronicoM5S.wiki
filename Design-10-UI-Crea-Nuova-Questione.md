@@ -7,7 +7,7 @@ Gli step del Wizard sono i seguenti:
 
 **Task M1** - **Wizard Step 1** - REGOLE
 
-<a href="http://tinypic.com?ref=e99que" target="_blank"><img src="http://i38.tinypic.com/e99que.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=ok1xrc" target="_blank"><img src="http://i40.tinypic.com/ok1xrc.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 **Task M2** - **Wizard Step 2** - TITOLO QUESTIONE
 
