@@ -40,7 +40,7 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 
 **Task M8** - **Wizard Step 8** - DESCRIZIONE PROPOSTA
 
-<a href="http://tinypic.com?ref=2cyhdh5" target="_blank"><img src="http://i33.tinypic.com/2cyhdh5.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=jagnlv" target="_blank"><img src="http://i43.tinypic.com/jagnlv.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 **Task M9** - **Wizard Step 9** - TESTO PROPOSTA
 
