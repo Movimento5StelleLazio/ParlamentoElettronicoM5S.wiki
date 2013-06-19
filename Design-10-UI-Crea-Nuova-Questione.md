@@ -17,7 +17,7 @@ NOTA: Se il titolo è già esistente, il bottone "PROSSIMA FASE" viene disabilit
 
 **Task M3** - **Wizard Step 3** - DESCRIZIONE QUESTIONE
 
-<a href="http://tinypic.com?ref=szy0di" target="_blank"><img src="http://i37.tinypic.com/szy0di.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=ib9zq9" target="_blank"><img src="http://i44.tinypic.com/ib9zq9.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 **Task M4** - **Wizard Step 4** - PAROLE CHIAVE QUESTIONE
 
