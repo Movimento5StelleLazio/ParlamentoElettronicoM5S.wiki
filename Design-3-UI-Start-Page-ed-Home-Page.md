@@ -37,7 +37,7 @@ nella colonna di destra della home page ("Le Tue Proposte") si dovrebbero vedere
 - E' autore di almeno una Proposta relativa alla Issue
 - E' autore o sostenitore di una proposta di emendamento ad almeno una Proposta
 
-Nel box di ogni Issue (Questione) vanno elencate solo le Proposte:
+Nel suddetto box di ogni Issue (Questione) vanno elencate solo le Proposte:
 - Fatte dall'utente (inclusa quella di base associata alla Issue se è l'autore della stessa)
 - Verso le quali l'utente propone o sosteniene emendamenti
 
