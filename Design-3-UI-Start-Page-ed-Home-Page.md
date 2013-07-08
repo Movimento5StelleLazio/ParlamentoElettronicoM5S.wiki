@@ -32,7 +32,7 @@ In caso di voto con il metodo **Schultz**, verrà visualizzato nel box della pro
 
 Nei box delle proposte elencati nella colonna di destra ("Le Tue Proposte") ad ogni box verrà aggiunta una label rettangolare analoga, ma con dentro visualizzata la attuale FASE della proposta, con un colore corrispondente.
 
-nella colonna di destra della home page ("Le Tue Proposte") si dovrebbero vedere solo le Issue (questioni) dove l'utente ha almeno una di queste caratteristiche:
+Nella colonna di destra della home page ("Le Tue Proposte") si dovrebbero vedere solo le Issue (questioni) dove l'utente ha almeno una di queste caratteristiche:
 - E' autore della Issue
 - E' autore di almeno una Proposta relativa alla Issue
 - E' autore di una proposta di emendamento ad almeno una Proposta
