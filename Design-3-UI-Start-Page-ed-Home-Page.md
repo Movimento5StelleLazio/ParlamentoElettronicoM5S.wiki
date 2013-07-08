@@ -35,11 +35,11 @@ Nei box delle proposte elencati nella colonna di destra ("Le Tue Proposte") ad o
 nella colonna di destra della home page ("Le Tue Proposte") si dovrebbero vedere solo le Issue (questioni) dove l'utente ha almeno una di queste caratteristiche:
 - E' autore della Issue
 - E' autore di almeno una Proposta relativa alla Issue
-- E' autore o sostenitore di una proposta di emendamento ad almeno una Proposta
+- E' autore di una proposta di emendamento ad almeno una Proposta
 
 Nel suddetto box di ogni Issue (Questione) vanno elencate solo le Proposte:
 - Fatte dall'utente (inclusa quella di base associata alla Issue se è l'autore della stessa)
-- Verso le quali l'utente propone o sosteniene emendamenti
+- Verso le quali l'utente ha proposto emendamenti
 
 <a href="http://tinypic.com?ref=29fcdh3" target="_blank"><img src="http://i48.tinypic.com/29fcdh3.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
