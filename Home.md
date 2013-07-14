@@ -11,6 +11,8 @@ GRUPPO DISCUSSIONE: https://www.facebook.com/groups/discussione.parlamento.m5sla
 DOCUMENTAZIONE: Progetto Parlamento Elettronico Regionale del M5S v0.19
 http://www.scribd.com/doc/153119832/Parlamento-Elettronico-Movimento-5-Stelle-Diapositive-Conferenza-Stampa-10-Luglio-2013-by-Emanuele-Sabetta
 
+PROTOCOLLO PER I CERTIFICATORI: https://pdfzen.com/f8c491
+
 This project is a fork of:
 http://www.public-software-group.org/liquid_feedback_frontend
 
