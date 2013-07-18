@@ -183,5 +183,13 @@ Modifiche da fare:
 
 * Branch: test
 
+**Implemented** - DB TABLE "checked_event"
+
+    1.  PRIMARY KEY ("event_id", "member_id")
+    2.  Campo "event_id" Datatype: int4
+    2.  Campo "member_id" Datatype: int4
+
+* Branch: test
+
 **Footnotes**
 ---------
