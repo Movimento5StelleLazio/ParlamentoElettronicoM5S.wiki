@@ -168,7 +168,7 @@ Modifiche da fare:
 
     1.  Campo "title" (TITOLO QUESTIONE) Datatype: text
     2.  Campo "brief_description" (DESCRIZIONE QUESTIONE ) Datatype: text
-    3.  Campo "keywords" (PAROLE CHIAVE QUESTIONE ) Datatype: tsvector
+    3.  Campo "keywords" (PAROLE CHIAVE QUESTIONE ) Datatype: tsvector **[OBSOLETO, DA RIMUOVERE]**
     4.  Campo "problem_description" (DESCRIZIONE PROBLEMA ) Datatype: text
     5.  Campo "aim_description" (DESCRIZIONE OBIETTIVO ) Datatype: text
 
@@ -188,6 +188,21 @@ Modifiche da fare:
     1.  PRIMARY KEY ("event_id", "member_id")
     2.  Campo "event_id" Datatype: int4
     2.  Campo "member_id" Datatype: int4
+
+* Branch: test
+
+**Implemented** - DB TABLE "keyword"
+
+    1.  Campo "id" -> serial (PRIMARY KEY)
+    2.  Campo "name" Datatype: text
+ 
+* Branch: test
+
+**Implemented** - DB TABLE "issue_keyword"
+
+    1.  PRIMARY KEY ("issue_id", "keyword_id")
+    2.  Campo "issue_id" Datatype: int4
+    2.  Campo "keyword_id" Datatype: int4
 
 * Branch: test
 
