@@ -23,7 +23,7 @@ A differenza del layout originale di liquid qui:
 * i testi dei Suggerimenti (qui rinominati "Emendamenti") sono accompagnati da un sottotitolo, che corrisponde alla descrizione breve dell'emendamento.
 * Sulla sinistra in cima alla Lista Emendamenti vi è un "group button" con due bottoni alternativi: "Visualizza Lista Modifiche Proposte" e "Visualizza Lista Modifiche Accettate". Il primo visualizza solo la lista degli emendamenti non ancora implementati, il secondo quelli già implementati nel testo della proposta.
 * Sulla destra in cima alla Lista Emendamenti vi è un "group button" con tre bottoni mutualmente esclusivi: "Ordina per Consenso", "Ordina per Sostenitori" e "Ordina per Data Ultimo Evento". Questi bottoni cambiano l'ordinamento nel seguente modo: il primo in base al valore di consenso (utilizza l'ordinamento di default di Liquid Feedback: [Proportional Order Of Suggestions](http://dev.liquidfeedback.org/trac/lf/wiki/ProportionalOrderOfSuggestions) ) , il secondo in base al numero di sostenitori totali (inclusi i sostenitori potenziali), e il terzo in base alla data dell'ultimo evento relativo all'emendamento.
-
+* Un bottone grande alla fine con la label "Scarica I Dati dei Voti dei sostenitori per scrutinarli sul tuo computer" consente di scaricare i dati di voto/supporto espressi sino ad ora per ogni emendamento in formato HUMAN READABLE (TXT - Unicode). Un testo guida in grande con scritto "Controlla in Modo indipendente che il conteggio e lo scrutinio dei voti dei sostenitori sia regolare:", seguito da una freccia che indica il bottone, è presente alla sinistra del bottone stesso.
 
 
 
