@@ -17,17 +17,17 @@
 ![box_commissioni_step3](https://f.cloud.github.com/assets/3833084/832143/fe9ce702-f235-11e2-81be-e9ce2cdc73bd.png)
 
 
-**Task R2** - **BOX COMMISSIONI TECNICHE - STATO 3 PASSO 3 ** : Fase Riquadro commissioni, "Passo 3 - Convocazione dei Membri della Commissione"
+**Task R4** - **BOX COMMISSIONI TECNICHE - STATO 3 PASSO 3 ** : Fase Riquadro commissioni, "Passo 3 - Convocazione dei Membri della Commissione"
 
 ![box_commissioni_step4](https://f.cloud.github.com/assets/3833084/832145/083aadbc-f236-11e2-98e2-e371efe7d538.png)
 
 
-**Task R2** - **BOX COMMISSIONI TECNICHE - STATO 4 PASSO 4 ** : Fase Riquadro commissioni, "Passo 4 - Esame della Proposta da parte della Commissione"
+**Task R5** - **BOX COMMISSIONI TECNICHE - STATO 4 PASSO 4 ** : Fase Riquadro commissioni, "Passo 4 - Esame della Proposta da parte della Commissione"
 
 ![box_commissioni_step5](https://f.cloud.github.com/assets/3833084/832146/1400e03a-f236-11e2-8352-6431fbcfb186.png)
 
 
-**Task R2** - **BOX COMMISSIONI TECNICHE - STATO 5 PASSO 5 ** :  Fase Riquadro commissioni, "Passo 5 - Pubblicazione del Rapporto della Commissione"
+**Task R6** - **BOX COMMISSIONI TECNICHE - STATO 5 PASSO 5 ** :  Fase Riquadro commissioni, "Passo 5 - Pubblicazione del Rapporto della Commissione"
 
 ![box_commissioni_step6](https://f.cloud.github.com/assets/3833084/832147/24585b84-f236-11e2-9171-4d94addbc691.png)
 
