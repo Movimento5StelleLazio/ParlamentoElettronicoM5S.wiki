@@ -27,7 +27,7 @@
 ![box_commissioni_step5](https://f.cloud.github.com/assets/3833084/832146/1400e03a-f236-11e2-8352-6431fbcfb186.png)
 
 
-**Task R6** - **BOX COMMISSIONI TECNICHE - STATO 5 PASSO 5 ** :  Fase Riquadro commissioni, "Passo 5 - Pubblicazione del Rapporto della Commissione"
+**Task R6** - **BOX COMMISSIONI TECNICHE - STATO 5 PASSO 5 ** :  Fase Riquadro commissioni, "Passo 5 - Pubblicazione del Rapporto della Commissione". L'indicatore dell'esito può essere VERDE (parere FAVOREVOLE) o rosso (parere CONTRARIO).
 
 ![box_commissioni_step6](https://f.cloud.github.com/assets/3833084/832147/24585b84-f236-11e2-9171-4d94addbc691.png)
 
