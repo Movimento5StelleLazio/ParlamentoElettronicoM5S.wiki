@@ -1,8 +1,6 @@
-Welcome to the Parlamento Elettronico M5S wiki!
+Welcome to the Parelon wiki!
 
-SITO WEB: http://www.parelon.lazio.it/
-
-BLOG: http://parlamentoelettronicom5s.blogspot.it/
+SITO WEB: https://www.parelon.com/
 
 PAGINA UFFICIALE FACEBOOK: https://www.facebook.com/ParlamentoElettronicoOnline
 
